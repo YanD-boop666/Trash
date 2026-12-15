@@ -1,0 +1,95 @@
+{
+  "exp_name": "PC2_alexnetp",
+  "model": "alexnetp",
+  "params_M": 57.028,
+  "config": {
+    "exp_name": "PC2_alexnetp",
+    "model": "alexnetp",
+    "epochs": 25,
+    "batch": 64,
+    "lr": 0.0003,
+    "opt": "adamw",
+    "wd": 0.0005,
+    "sched": "cosine",
+    "warmup": 2,
+    "act": "relu",
+    "size": 224,
+    "aug": "base",
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "freeze_epochs": 0,
+    "ema": true,
+    "ema_decay": 0.999,
+    "bb_lr_scale": 1.0,
+    "use_cbam": true,
+    "stem": "v1",
+    "pool": "gem",
+    "patience": 10,
+    "workers": 0,
+    "seed": 42,
+    "notes": "AlexNet 预训练，57M 参数，代表早期大卷积核 + 大全连接范式"
+  },
+  "best_epoch": 11,
+  "epochs_run": 21,
+  "train_time_sec": 100.4,
+  "val": {
+    "accuracy": 0.8791666666666667,
+    "precision_macro": 0.90062340929844,
+    "recall_macro": 0.8550316114681679,
+    "f1_macro": 0.8710305710288336,
+    "f1_weighted": 0.8799246029762181
+  },
+  "test": {
+    "accuracy": 0.8977035490605428,
+    "precision_macro": 0.9159597912572385,
+    "recall_macro": 0.8627223562312668,
+    "f1_macro": 0.8812686302870062,
+    "f1_weighted": 0.8964485292716611
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 0.9864864864864865,
+      "recall": 0.948051948051948,
+      "f1": 0.9668874172185431,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.8383838383838383,
+      "recall": 0.8924731182795699,
+      "f1": 0.8645833333333334,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.8987341772151899,
+      "recall": 0.8987341772151899,
+      "f1": 0.8987341772151899,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.8870967741935484,
+      "recall": 0.9565217391304348,
+      "f1": 0.9205020920502092,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.8850574712643678,
+      "recall": 0.8651685393258427,
+      "f1": 0.875,
+      "support": 89
+    },
+    "trash": {
+      "precision": 1.0,
+      "recall": 0.6153846153846154,
+      "f1": 0.7619047619047619,
+      "support": 26
+    }
+  },
+  "notes": "AlexNet 预训练，57M 参数，代表早期大卷积核 + 大全连接范式"
+}

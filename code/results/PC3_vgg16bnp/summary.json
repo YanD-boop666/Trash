@@ -1,0 +1,95 @@
+{
+  "exp_name": "PC3_vgg16bnp",
+  "model": "vgg16_bnp",
+  "params_M": 134.294,
+  "config": {
+    "exp_name": "PC3_vgg16bnp",
+    "model": "vgg16_bnp",
+    "epochs": 25,
+    "batch": 32,
+    "lr": 0.0003,
+    "opt": "adamw",
+    "wd": 0.0005,
+    "sched": "cosine",
+    "warmup": 2,
+    "act": "relu",
+    "size": 224,
+    "aug": "base",
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "freeze_epochs": 0,
+    "ema": true,
+    "ema_decay": 0.999,
+    "bb_lr_scale": 1.0,
+    "use_cbam": true,
+    "stem": "v1",
+    "pool": "gem",
+    "patience": 10,
+    "workers": 0,
+    "seed": 42,
+    "notes": "VGG16-BN 预训练，138M 参数，代表“更深更简单”的范式"
+  },
+  "best_epoch": 17,
+  "epochs_run": 25,
+  "train_time_sec": 1524.4,
+  "val": {
+    "accuracy": 0.9083333333333333,
+    "precision_macro": 0.9194478462397978,
+    "recall_macro": 0.8909982620769584,
+    "f1_macro": 0.9019085138999445,
+    "f1_weighted": 0.908265277116985
+  },
+  "test": {
+    "accuracy": 0.9311064718162839,
+    "precision_macro": 0.9211785420939508,
+    "recall_macro": 0.9087938318495121,
+    "f1_macro": 0.9144337619861527,
+    "f1_weighted": 0.9306180069068681
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 1.0,
+      "recall": 0.961038961038961,
+      "f1": 0.9801324503311258,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.9263157894736842,
+      "recall": 0.946236559139785,
+      "f1": 0.9361702127659575,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.9210526315789473,
+      "recall": 0.8860759493670886,
+      "f1": 0.9032258064516129,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.926829268292683,
+      "recall": 0.991304347826087,
+      "f1": 0.957983193277311,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.9195402298850575,
+      "recall": 0.898876404494382,
+      "f1": 0.9090909090909091,
+      "support": 89
+    },
+    "trash": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7692307692307693,
+      "f1": 0.8,
+      "support": 26
+    }
+  },
+  "notes": "VGG16-BN 预训练，138M 参数，代表“更深更简单”的范式"
+}

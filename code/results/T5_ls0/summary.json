@@ -1,0 +1,95 @@
+{
+  "exp_name": "T5_ls0",
+  "model": "gbnet18",
+  "params_M": 11.254,
+  "config": {
+    "exp_name": "T5_ls0",
+    "model": "gbnet18",
+    "epochs": 45,
+    "batch": 64,
+    "lr": 0.001,
+    "opt": "adamw",
+    "wd": 0.0001,
+    "sched": "cosine",
+    "warmup": 3,
+    "act": "relu",
+    "size": 160,
+    "aug": "base",
+    "loss": "ce",
+    "label_smoothing": 0.0,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "freeze_epochs": 0,
+    "ema": false,
+    "ema_decay": 0.999,
+    "bb_lr_scale": 1.0,
+    "use_cbam": true,
+    "stem": "v2",
+    "pool": "gem",
+    "patience": 12,
+    "workers": 0,
+    "seed": 42,
+    "notes": ""
+  },
+  "best_epoch": 30,
+  "epochs_run": 42,
+  "train_time_sec": 132.2,
+  "val": {
+    "accuracy": 0.8166666666666667,
+    "precision_macro": 0.8490228095491253,
+    "recall_macro": 0.8118704439489667,
+    "f1_macro": 0.8231268926748682,
+    "f1_weighted": 0.8165532206536259
+  },
+  "test": {
+    "accuracy": 0.8079331941544885,
+    "precision_macro": 0.7922677709039957,
+    "recall_macro": 0.7799961588305154,
+    "f1_macro": 0.7844382710304392,
+    "f1_weighted": 0.808533328247532
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 0.9428571428571428,
+      "recall": 0.8571428571428571,
+      "f1": 0.8979591836734694,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.7264150943396226,
+      "recall": 0.8279569892473119,
+      "f1": 0.7738693467336684,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.7674418604651163,
+      "recall": 0.8354430379746836,
+      "f1": 0.8,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.8909090909090909,
+      "recall": 0.8521739130434782,
+      "f1": 0.8711111111111111,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.7738095238095238,
+      "recall": 0.7303370786516854,
+      "f1": 0.7514450867052023,
+      "support": 89
+    },
+    "trash": {
+      "precision": 0.6521739130434783,
+      "recall": 0.5769230769230769,
+      "f1": 0.6122448979591837,
+      "support": 26
+    }
+  },
+  "notes": ""
+}

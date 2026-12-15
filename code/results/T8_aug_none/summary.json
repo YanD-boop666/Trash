@@ -1,0 +1,95 @@
+{
+  "exp_name": "T8_aug_none",
+  "model": "gbnet18",
+  "params_M": 11.254,
+  "config": {
+    "exp_name": "T8_aug_none",
+    "model": "gbnet18",
+    "epochs": 45,
+    "batch": 64,
+    "lr": 0.001,
+    "opt": "adamw",
+    "wd": 0.0001,
+    "sched": "cosine",
+    "warmup": 3,
+    "act": "relu",
+    "size": 160,
+    "aug": "none",
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "freeze_epochs": 0,
+    "ema": false,
+    "ema_decay": 0.999,
+    "bb_lr_scale": 1.0,
+    "use_cbam": true,
+    "stem": "v2",
+    "pool": "gem",
+    "patience": 12,
+    "workers": 0,
+    "seed": 42,
+    "notes": ""
+  },
+  "best_epoch": 14,
+  "epochs_run": 26,
+  "train_time_sec": 70.7,
+  "val": {
+    "accuracy": 0.7791666666666667,
+    "precision_macro": 0.7778381757889955,
+    "recall_macro": 0.7488708169525445,
+    "f1_macro": 0.7586656366790474,
+    "f1_weighted": 0.7800554642240822
+  },
+  "test": {
+    "accuracy": 0.7661795407098121,
+    "precision_macro": 0.7418985527100662,
+    "recall_macro": 0.7253120348284261,
+    "f1_macro": 0.7311216707216666,
+    "f1_weighted": 0.764491041157166
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 0.9104477611940298,
+      "recall": 0.7922077922077922,
+      "f1": 0.8472222222222222,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.7395833333333334,
+      "recall": 0.7634408602150538,
+      "f1": 0.7513227513227513,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.7575757575757576,
+      "recall": 0.6329113924050633,
+      "f1": 0.6896551724137931,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.8217054263565892,
+      "recall": 0.9217391304347826,
+      "f1": 0.8688524590163934,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.6804123711340206,
+      "recall": 0.7415730337078652,
+      "f1": 0.7096774193548387,
+      "support": 89
+    },
+    "trash": {
+      "precision": 0.5416666666666666,
+      "recall": 0.5,
+      "f1": 0.52,
+      "support": 26
+    }
+  },
+  "notes": ""
+}

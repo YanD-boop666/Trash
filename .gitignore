@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# 训练缓存
+_torch_cache/
+
+# 本地数据与模型权重（大文件，不入库）
+dataset/
+*.pt
+*.pth
+*.onnx
+code/results/checkpoints/
+code/results/**/best.pt
+
+# 打包/报告产物
+*.zip
+*.log
+report.html

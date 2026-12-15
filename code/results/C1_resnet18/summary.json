@@ -1,0 +1,89 @@
+{
+  "exp_name": "C1_resnet18",
+  "model": "resnet18",
+  "params_M": 11.18,
+  "config": {
+    "exp_name": "C1_resnet18",
+    "model": "resnet18",
+    "epochs": 45,
+    "batch": 64,
+    "lr": 0.001,
+    "opt": "adamw",
+    "wd": 0.0001,
+    "sched": "cosine",
+    "warmup": 3,
+    "act": "relu",
+    "size": 160,
+    "aug": "base",
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "use_cbam": true,
+    "stem": "v2",
+    "pool": "gem",
+    "patience": 12,
+    "workers": 0,
+    "seed": 42,
+    "notes": "与官方 ResNet18 原版对比，验证改进是否有效"
+  },
+  "best_epoch": 39,
+  "epochs_run": 45,
+  "train_time_sec": 142.7,
+  "val": {
+    "accuracy": 0.8541666666666666,
+    "precision_macro": 0.8566737427850302,
+    "recall_macro": 0.8517049229361465,
+    "f1_macro": 0.8531006270643072,
+    "f1_weighted": 0.8543144121507896
+  },
+  "test": {
+    "accuracy": 0.8350730688935282,
+    "precision_macro": 0.8350134338860155,
+    "recall_macro": 0.808860195755109,
+    "f1_macro": 0.8191359960111222,
+    "f1_weighted": 0.8339983561455314
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 0.9154929577464789,
+      "recall": 0.8441558441558441,
+      "f1": 0.8783783783783784,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.7663551401869159,
+      "recall": 0.8817204301075269,
+      "f1": 0.82,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.8421052631578947,
+      "recall": 0.810126582278481,
+      "f1": 0.8258064516129032,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.8617886178861789,
+      "recall": 0.9217391304347826,
+      "f1": 0.8907563025210085,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.8148148148148148,
+      "recall": 0.7415730337078652,
+      "f1": 0.7764705882352941,
+      "support": 89
+    },
+    "trash": {
+      "precision": 0.8095238095238095,
+      "recall": 0.6538461538461539,
+      "f1": 0.723404255319149,
+      "support": 26
+    }
+  },
+  "notes": "与官方 ResNet18 原版对比，验证改进是否有效"
+}

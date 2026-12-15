@@ -1,0 +1,89 @@
+{
+  "exp_name": "C3_vgg11_bn",
+  "model": "vgg11_bn",
+  "params_M": 128.796,
+  "config": {
+    "exp_name": "C3_vgg11_bn",
+    "model": "vgg11_bn",
+    "epochs": 45,
+    "batch": 64,
+    "lr": 0.001,
+    "opt": "adamw",
+    "wd": 0.0001,
+    "sched": "cosine",
+    "warmup": 3,
+    "act": "relu",
+    "size": 160,
+    "aug": "base",
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "gamma": 2.0,
+    "dropout": 0.2,
+    "balanced": false,
+    "class_weight": false,
+    "grad_clip": 5.0,
+    "use_cbam": true,
+    "stem": "v2",
+    "pool": "gem",
+    "patience": 12,
+    "workers": 0,
+    "seed": 42,
+    "notes": "VGG11-BN 参数量大但结构简单，是否过拟合"
+  },
+  "best_epoch": 14,
+  "epochs_run": 26,
+  "train_time_sec": 180.7,
+  "val": {
+    "accuracy": 0.45416666666666666,
+    "precision_macro": 0.4091565954747267,
+    "recall_macro": 0.3910903012048898,
+    "f1_macro": 0.3432866377760098,
+    "f1_weighted": 0.38983459462812736
+  },
+  "test": {
+    "accuracy": 0.4572025052192067,
+    "precision_macro": 0.3383291640118795,
+    "recall_macro": 0.4000831120378634,
+    "f1_macro": 0.3518501313595846,
+    "f1_weighted": 0.3951415044008091
+  },
+  "test_per_class": {
+    "cardboard": {
+      "precision": 0.7021276595744681,
+      "recall": 0.8571428571428571,
+      "f1": 0.7719298245614035,
+      "support": 77
+    },
+    "glass": {
+      "precision": 0.13333333333333333,
+      "recall": 0.021505376344086023,
+      "f1": 0.037037037037037035,
+      "support": 93
+    },
+    "metal": {
+      "precision": 0.35714285714285715,
+      "recall": 0.25316455696202533,
+      "f1": 0.2962962962962963,
+      "support": 79
+    },
+    "paper": {
+      "precision": 0.41237113402061853,
+      "recall": 0.6956521739130435,
+      "f1": 0.517799352750809,
+      "support": 115
+    },
+    "plastic": {
+      "precision": 0.425,
+      "recall": 0.5730337078651685,
+      "f1": 0.4880382775119617,
+      "support": 89
+    },
+    "trash": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 26
+    }
+  },
+  "notes": "VGG11-BN 参数量大但结构简单，是否过拟合"
+}

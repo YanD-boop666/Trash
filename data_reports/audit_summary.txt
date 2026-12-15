@@ -1,0 +1,28 @@
+==============================================================
+TrashNet 原始数据审查汇总
+==============================================================
+图片总数             : 2527
+可正常解码           : 2527
+损坏/无法解码        : 0
+
+尺寸种类             : 1
+    512x384            : 2527 张
+
+精确重复组数         : 3 组，可删 3 张
+    - group 81546d1362d75fc6: glass/glass115.jpg | metal/metal91.jpg
+    - group c41b99aec8a3257c: glass/glass176.jpg | plastic/plastic152.jpg
+    - group e971f4f8f50e960e: glass/glass389.jpg | plastic/plastic332.jpg
+
+近似重复对(dHash<=5) : 3305 对，其中跨类别 2194 对
+
+清晰度 Laplacian 方差 : min=2.0  中位数=172.4  max=4118.4  P5=16.5
+亮度均值             : min=78.0 中位=168.4 max=224.4
+背景占比             : min=0.000 中位=0.482 max=0.999
+
+各类别 × （张数 / 背景占比中位 / 清晰度中位 / 前景框面积占比中位）
+  纸板    (cardboard ) n= 403  bg=0.365  sharp=   145.5  bbox=1.000  lum=153.2
+  玻璃    (glass     ) n= 501  bg=0.551  sharp=   108.8  bbox=0.852  lum=172.6
+  金属    (metal     ) n= 410  bg=0.490  sharp=   233.7  bbox=0.815  lum=160.9
+  纸张    (paper     ) n= 594  bg=0.415  sharp=   398.8  bbox=1.000  lum=170.7
+  塑料    (plastic   ) n= 482  bg=0.502  sharp=   143.0  bbox=0.961  lum=172.4
+  其他垃圾  (trash     ) n= 137  bg=0.563  sharp=   117.1  bbox=0.809  lum=171.8
